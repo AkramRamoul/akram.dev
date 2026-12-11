@@ -16,18 +16,20 @@ export function SkillsSection() {
         <div>
           <h3 className="text-lg font-bold mb-2">Frameworks & Libraries</h3>
           <p className="text-gray-300 mb-6">
-            React, Next.js, Angular, Ionic, Node.js, Express, Jersey (JAX-RS),
-            Electron, Tailwind CSS
+            React, Next.js, React Native, Expo, Angular, Ionic, Node.js,
+            Express, Jersey (JAX-RS), Electron, Tailwind CSS
           </p>
         </div>
         <div>
           <h3 className="text-lg font-bold mb-2">Databases</h3>
-          <p className="text-gray-300 mb-6">SQL, MySQL, PostgreSQL, MongoDb</p>
+          <p className="text-gray-300 mb-6">SQL, MySQL, PostgreSQL, MongoDB</p>
         </div>
         <div>
           <h3 className="text-lg font-bold mb-2">Tools & Platforms</h3>
-          <p className="text-gray-300 mb-6">Git, Docker, Prisma, Drizzle, Compiere ERP, ERPNext, Stripe, Payload
-            CMS, Vercel</p>
+          <p className="text-gray-300 mb-6">
+            Git, Linux, Jenkins (CI/CD), Docker, Prisma, Drizzle, Compiere ERP,
+            ERPNext, Stripe, Payload CMS, Vercel
+          </p>
         </div>
       </div>
     </section>

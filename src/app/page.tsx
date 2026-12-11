@@ -8,7 +8,7 @@ const experienceItems = [
     title: "Full-Stack Developer @ Wanasis",
     period: "Present",
     description:
-      "building cross-platform mobile apps with Ionic, Angular, and SCSS, backed by Java REST APIs (Jersey) on top of the Compiere ERP. also developing and customizing ERPNext modules in Python to fit business workflows.",
+      "building cross-platform mobile apps with Ionic, Angular, and SCSS, and the Java backend behind them: REST APIs (Jersey) and business logic on top of the Compiere ERP. i deploy and maintain services on Linux servers and automate builds and deployments with Jenkins CI/CD pipelines. also developing and customizing ERPNext modules in Python to fit business workflows.",
   },
   {
     title: "Full-Stack Developer (Freelance)",
@@ -20,10 +20,10 @@ const experienceItems = [
 
 const projectItems = [
   {
-    title: "Clinic Management System",
-    period: "Feb 2026",
+    title: "MediPro: Clinic Management System",
+    period: "Feb 2025 - Present",
     description:
-      "commercial desktop software sold to private clinics: patient records, digital prescriptions, consultation history, and clinic finances, all working offline.",
+      "commercial software for doctors, sold to private clinics: an offline Electron desktop app for consultations, bilingual prescriptions, lab requests, and finances, multi-workstation over the local network, plus an Android companion app that scans patient ID cards.",
   },
   {
     title: "Multi-Tenant Store",
