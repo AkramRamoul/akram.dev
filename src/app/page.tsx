@@ -26,6 +26,13 @@ const projectItems = [
       "commercial software for doctors, sold to private clinics: an offline Electron desktop app for consultations, bilingual prescriptions, lab requests, and finances, multi-workstation over the local network, plus an Android companion app that scans patient ID cards.",
   },
   {
+    title: "ERPNext Companion",
+    period: "Nov 2026 - Present",
+    description:
+      "Android app for clinic staff who work in ERPNext: stock lookup and barcode scanning, sales orders, patients, appointments, and an ID card scanner that opens the right form on the reception PC.",
+    href: "https://github.com/AkramRamoul/erpnext-companion",
+  },
+  {
     title: "Multi-Tenant Store",
     period: "Nov 2025",
     description:

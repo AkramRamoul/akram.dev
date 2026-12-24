@@ -32,6 +32,32 @@ const projects = [
     ],
   },
   {
+    title: "ERPNext Companion",
+    role: "Android app",
+    period: "Nov 2026 - Present",
+    description:
+      "An Android app for clinic staff who work in ERPNext all day. It answers the questions they ask most, like \"do we have it?\" and \"what's on this patient's order?\", without going back to a desktop.",
+    infos: [
+      "Stock search and barcode scanning, with quantities across every warehouse and clear low and out-of-stock marks",
+      "Sales orders: browse by status, submit or cancel, and build new ones with live prices and stock, saved on the phone until sent",
+      "Patient pages with lifetime sales, unpaid invoices, and recent orders, plus one-tap call, WhatsApp, or email",
+      "ID card scanner that reads the MRZ on the phone with ML Kit and opens the matching ERPNext form on the reception PC",
+      "Sales dashboard for 7, 30, or 90 days compared with the period before",
+      "Tested with Vitest unit tests and Playwright end-to-end tests against a made-up ERPNext",
+    ],
+    technologies: [
+      "Angular",
+      "Ionic",
+      "Capacitor",
+      "TypeScript",
+      "ERPNext",
+      "ML Kit",
+      "Vitest",
+      "Playwright",
+    ],
+    href: "https://github.com/AkramRamoul/erpnext-companion",
+  },
+  {
     title: "Multi-Tenant Store",
     role: "Nov 2025",
     description:
